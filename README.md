@@ -14,13 +14,13 @@ Only the final network diagrams are shared in this repository. The original case
 
 ### HQ Addressing Scheme
 
-![HQ Addressing Scheme](Addressing%20Schema%20HQ%281%29.png)
+![HQ Addressing Scheme](Addressing%20Schema%20HQ.png)
 
 ---
 
 ### Branch Addressing Scheme
 
-![Branch Addressing Scheme](Addressing%20Schema%20Branch%281%29.png)
+![Branch Addressing Scheme](Addressing%20Schema%20Branch.png)
 
 ---
 
